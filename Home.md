@@ -1,6 +1,6 @@
 Welcome to the A.Subiros and J.Aranzabal wiki!
 
-https://github.com/JoneAranzabal/DrinkingGame-2/wiki/1.-Components
+[Components](https://github.com/JoneAranzabal/DrinkingGame-2/wiki/1.-Components)
 
 We present the second version of the Drinking Game! Next you will find the steps that you will have to follow to play:
 
