@@ -2,6 +2,14 @@ Welcome to the A.Subiros and J.Aranzabal wiki!
 
 [Components](https://github.com/JoneAranzabal/DrinkingGame-2/wiki/1.-Components)
 
+[Electrical Connections](https://github.com/JoneAranzabal/DrinkingGame-2/wiki/2.-Electrical-connections)
+
+[Diagram Flow](https://github.com/JoneAranzabal/DrinkingGame-2/wiki/3.-Diagram-Flow)
+
+[Video](https://github.com/JoneAranzabal/DrinkingGame-2/wiki/4.-Video)
+
+[Reflection](https://github.com/JoneAranzabal/DrinkingGame-2/wiki/5.-Reflection)
+
 We present the second version of the Drinking Game! Next you will find the steps that you will have to follow to play:
 
 First of all, you have to choose how many players you are. You can see it on the screen of the computer, and you can also listen to the indications through the loudspeaker. You'll have 10s to choose the number of users. You have a maximum of 6 players.
